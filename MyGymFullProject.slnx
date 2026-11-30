@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BusinessLayer/TraineesBusinessLayer.csproj" Id="47b61f7f-0cc7-40d0-ba6a-b3806e42929a" />
+  <Project Path="../DataAccessLayer/DataAccessLayer.csproj" Id="5d75cab2-3781-490b-8df4-00a9d55ab3d4" />
+  <Project Path="MyGymFullProject.csproj" Id="3ac96da5-4664-4cec-bf9f-0d16c0ab2643" />
+</Solution>
