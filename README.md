@@ -8,10 +8,6 @@ A desktop application that streamlines gym operations, trainee tracking, and dat
 - **Clear interface:** a clean grid showing IDs, names, contact info, and subscription plans at a glance
 - **Error handling:** validation and error handling throughout the app
 
-## Screenshots
-![Main screen](screenshots/main.png)
-![Add trainee](screenshots\p.png)
-
 
 ## Tech Stack
 - **Language and framework:** C# / .NET (Windows Forms)
